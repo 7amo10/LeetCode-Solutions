@@ -9,6 +9,7 @@
 | [0864-image-overlap](https://github.com/7amo10/LeetCode-Solutions/tree/master/0864-image-overlap) |
 | [1380-number-of-closed-islands](https://github.com/7amo10/LeetCode-Solutions/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/7amo10/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
+| [1459-apply-discount-every-n-orders](https://github.com/7amo10/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/7amo10/LeetCode-Solutions/tree/master/1477-product-of-the-last-k-numbers) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/7amo10/LeetCode-Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/7amo10/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -110,6 +111,7 @@
 |  |
 | ------- |
 | [1188-brace-expansion-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
+| [1459-apply-discount-every-n-orders](https://github.com/7amo10/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/7amo10/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/7amo10/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
@@ -423,6 +425,7 @@
 ## Design
 |  |
 | ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/7amo10/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/7amo10/LeetCode-Solutions/tree/master/1477-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
