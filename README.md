@@ -7,6 +7,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/7amo10/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0864-image-overlap](https://github.com/7amo10/LeetCode-Solutions/tree/master/0864-image-overlap) |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/7amo10/LeetCode-Solutions/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/7amo10/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1459-apply-discount-every-n-orders](https://github.com/7amo10/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
@@ -64,6 +65,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/7amo10/LeetCode-Solutions/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/7amo10/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [1692-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/7amo10/LeetCode-Solutions/tree/master/1692-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -75,6 +77,7 @@
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1188-brace-expansion-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/7amo10/LeetCode-Solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/7amo10/LeetCode-Solutions/tree/master/2210-find-target-indices-after-sorting-array) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/7amo10/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
@@ -111,6 +114,7 @@
 |  |
 | ------- |
 | [1188-brace-expansion-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1459-apply-discount-every-n-orders](https://github.com/7amo10/LeetCode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/7amo10/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/7amo10/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
@@ -138,6 +142,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/7amo10/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1188-brace-expansion-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/7amo10/LeetCode-Solutions/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/7amo10/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/7amo10/LeetCode-Solutions/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
@@ -206,6 +211,7 @@
 | [1188-brace-expansion-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/7amo10/LeetCode-Solutions/tree/master/1208-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/7amo10/LeetCode-Solutions/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/7amo10/LeetCode-Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
@@ -253,6 +259,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1380-number-of-closed-islands](https://github.com/7amo10/LeetCode-Solutions/tree/master/1380-number-of-closed-islands) |
 | [1396-count-servers-that-communicate](https://github.com/7amo10/LeetCode-Solutions/tree/master/1396-count-servers-that-communicate) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/7amo10/LeetCode-Solutions/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
