@@ -224,6 +224,7 @@
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/7amo10/LeetCode-Solutions/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/7amo10/LeetCode-Solutions/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3811-reverse-degree-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/7amo10/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/7amo10/LeetCode-Solutions/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/7amo10/LeetCode-Solutions/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/4220-minimum-operations-to-sort-a-string) |
@@ -331,6 +332,7 @@
 | [2361-calculate-digit-sum-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [3625-stone-removal-game](https://github.com/7amo10/LeetCode-Solutions/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/7amo10/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Segment Tree
 |  |
 | ------- |
@@ -360,6 +362,7 @@
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/7amo10/LeetCode-Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/7amo10/LeetCode-Solutions/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/7amo10/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
