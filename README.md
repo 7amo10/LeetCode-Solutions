@@ -25,6 +25,7 @@
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/7amo10/LeetCode-Solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/7amo10/LeetCode-Solutions/tree/master/2342-minimum-average-difference) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/7amo10/LeetCode-Solutions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
+| [2388-replace-elements-in-an-array](https://github.com/7amo10/LeetCode-Solutions/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/2393-match-substring-after-replacement) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/7amo10/LeetCode-Solutions/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/7amo10/LeetCode-Solutions/tree/master/2706-minimum-score-by-changing-two-elements) |
@@ -123,6 +124,7 @@
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/7amo10/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/7amo10/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/7amo10/LeetCode-Solutions/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/2393-match-substring-after-replacement) |
 | [2833-count-zero-request-servers](https://github.com/7amo10/LeetCode-Solutions/tree/master/2833-count-zero-request-servers) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
@@ -340,6 +342,7 @@
 | ------- |
 | [1710-find-servers-that-handled-most-number-of-requests](https://github.com/7amo10/LeetCode-Solutions/tree/master/1710-find-servers-that-handled-most-number-of-requests) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/7amo10/LeetCode-Solutions/tree/master/2388-replace-elements-in-an-array) |
 | [3625-stone-removal-game](https://github.com/7amo10/LeetCode-Solutions/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/7amo10/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
