@@ -239,6 +239,7 @@
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/7amo10/LeetCode-Solutions/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/7amo10/LeetCode-Solutions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4346-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -321,6 +322,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/7amo10/LeetCode-Solutions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/7amo10/LeetCode-Solutions/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4264-first-matching-character-from-both-ends](https://github.com/7amo10/LeetCode-Solutions/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4346-subsequence-after-one-replacement) |
 ## Combinatorics
 |  |
 | ------- |
