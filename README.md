@@ -56,6 +56,7 @@
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/7amo10/LeetCode-Solutions/tree/master/3950-maximum-k-to-sort-a-permutation) |
 | [4041-climbing-stairs-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/4041-climbing-stairs-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/7amo10/LeetCode-Solutions/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/7amo10/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/7amo10/LeetCode-Solutions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/7amo10/LeetCode-Solutions/tree/master/4184-minimum-operations-to-sort-a-permutation) |
@@ -93,6 +94,7 @@
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/7amo10/LeetCode-Solutions/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/7amo10/LeetCode-Solutions/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4257-sum-of-sortable-integers](https://github.com/7amo10/LeetCode-Solutions/tree/master/4257-sum-of-sortable-integers) |
 ## Greedy
 |  |
@@ -110,6 +112,7 @@
 | [3745-maximum-number-of-items-from-sale-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/3745-maximum-number-of-items-from-sale-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/7amo10/LeetCode-Solutions/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/7amo10/LeetCode-Solutions/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/7amo10/LeetCode-Solutions/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Linked List
 |  |
@@ -186,6 +189,7 @@
 | [3840-find-x-value-of-array-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/3840-find-x-value-of-array-ii) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/7amo10/LeetCode-Solutions/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/7amo10/LeetCode-Solutions/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/7amo10/LeetCode-Solutions/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/7amo10/LeetCode-Solutions/tree/master/4147-minimum-cost-to-acquire-required-items) |
 | [4245-count-commas-in-range](https://github.com/7amo10/LeetCode-Solutions/tree/master/4245-count-commas-in-range) |
