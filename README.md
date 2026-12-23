@@ -136,6 +136,7 @@
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/7amo10/LeetCode-Solutions/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/7amo10/LeetCode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2340-total-appeal-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/2340-total-appeal-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/7amo10/LeetCode-Solutions/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/2393-match-substring-after-replacement) |
 | [2833-count-zero-request-servers](https://github.com/7amo10/LeetCode-Solutions/tree/master/2833-count-zero-request-servers) |
@@ -247,6 +248,7 @@
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/7amo10/LeetCode-Solutions/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/7amo10/LeetCode-Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/7amo10/LeetCode-Solutions/tree/master/2243-check-if-all-as-appears-before-all-bs) |
+| [2340-total-appeal-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/2340-total-appeal-of-a-string) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2393-match-substring-after-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/2393-match-substring-after-replacement) |
 | [2496-count-days-spent-together](https://github.com/7amo10/LeetCode-Solutions/tree/master/2496-count-days-spent-together) |
@@ -277,6 +279,7 @@
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/7amo10/LeetCode-Solutions/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/7amo10/LeetCode-Solutions/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/7amo10/LeetCode-Solutions/tree/master/2193-count-fertile-pyramids-in-a-land) |
+| [2340-total-appeal-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/2340-total-appeal-of-a-string) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/7amo10/LeetCode-Solutions/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/7amo10/LeetCode-Solutions/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/7amo10/LeetCode-Solutions/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
