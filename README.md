@@ -153,6 +153,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3153-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/7amo10/LeetCode-Solutions/tree/master/3153-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/7amo10/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [3950-maximum-k-to-sort-a-permutation](https://github.com/7amo10/LeetCode-Solutions/tree/master/3950-maximum-k-to-sort-a-permutation) |
@@ -162,6 +163,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/7amo10/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1188-brace-expansion-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1188-brace-expansion-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/7amo10/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
@@ -189,6 +191,7 @@
 | [0319-bulb-switcher](https://github.com/7amo10/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/7amo10/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0866-rectangle-overlap](https://github.com/7amo10/LeetCode-Solutions/tree/master/0866-rectangle-overlap) |
 | [1307-ugly-number-iii](https://github.com/7amo10/LeetCode-Solutions/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/7amo10/LeetCode-Solutions/tree/master/1477-product-of-the-last-k-numbers) |
@@ -304,6 +307,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/7amo10/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/7amo10/LeetCode-Solutions/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/7amo10/LeetCode-Solutions/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1380-number-of-closed-islands](https://github.com/7amo10/LeetCode-Solutions/tree/master/1380-number-of-closed-islands) |
