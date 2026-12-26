@@ -68,6 +68,7 @@
 | [4184-minimum-operations-to-sort-a-permutation](https://github.com/7amo10/LeetCode-Solutions/tree/master/4184-minimum-operations-to-sort-a-permutation) |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/7amo10/LeetCode-Solutions/tree/master/4205-minimum-xor-path-in-a-grid) |
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/7amo10/LeetCode-Solutions/tree/master/4209-palindromic-path-queries-in-a-tree) |
+| [4212-toggle-light-bulbs](https://github.com/7amo10/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/7amo10/LeetCode-Solutions/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4256-construct-uniform-parity-array-i](https://github.com/7amo10/LeetCode-Solutions/tree/master/4256-construct-uniform-parity-array-i) |
 | [4257-sum-of-sortable-integers](https://github.com/7amo10/LeetCode-Solutions/tree/master/4257-sum-of-sortable-integers) |
@@ -103,6 +104,7 @@
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7amo10/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/7amo10/LeetCode-Solutions/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/7amo10/LeetCode-Solutions/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/7amo10/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 | [4257-sum-of-sortable-integers](https://github.com/7amo10/LeetCode-Solutions/tree/master/4257-sum-of-sortable-integers) |
 ## Greedy
 |  |
@@ -150,6 +152,7 @@
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/7amo10/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/7amo10/LeetCode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4105-smallest-unique-subarray](https://github.com/7amo10/LeetCode-Solutions/tree/master/4105-smallest-unique-subarray) |
+| [4212-toggle-light-bulbs](https://github.com/7amo10/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -385,6 +388,7 @@
 | [3625-stone-removal-game](https://github.com/7amo10/LeetCode-Solutions/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/7amo10/LeetCode-Solutions/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/7amo10/LeetCode-Solutions/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/7amo10/LeetCode-Solutions/tree/master/4212-toggle-light-bulbs) |
 ## Segment Tree
 |  |
 | ------- |
